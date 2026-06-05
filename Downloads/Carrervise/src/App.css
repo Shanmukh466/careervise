@@ -1,0 +1,15 @@
+/* App.css — Careervise supplemental styles */
+/* The primary design system lives in index.css */
+
+/* Override any lingering defaults */
+.hidden { display: none !important; }
+
+/* Smooth page transitions */
+.cv-fade-in {
+  animation: cv-fadeIn 0.25s ease forwards;
+}
+
+@keyframes cv-fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
